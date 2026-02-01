@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Radiología Axis — Diagnóstico por Imágenes</title>
+  <meta name="description" content="Radiología Axis. Servicio de Diagnóstico por Imágenes. Circuito para la práctica quiropráctica en Rosario." />
+  <meta name="theme-color" content="#0B3C6F" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --ink:#0B1220;
+      --muted:#475467;
+      --muted2:#667085;
+      --line: rgba(15,23,42,.10);
+      --brand:#0B3C6F;
+      --brand-soft:#EAF1F8;
+      --brand2:#1E6FA8;
+      --accent:#22B3C1;
+      --max: 980px;
+      --r: 18px;
+      --shadow: 0 18px 55px rgba(2,6,23,.10);
+      --shadow2: 0 12px 30px rgba(2,6,23,.08);
+    }
+
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.55;
+      -webkit-text-size-adjust:100%;
+      text-rendering: geometricPrecision;
+    }
+
+    /* HERO PRESTIGIO */
+    .hero{
+      position: relative;
+      overflow:hidden;
+      background: radial-gradient(1200px 420px at 50% -10%, rgba(11,60,111,0.06), transparent 60%), #ffffff;
+    }
+
+    .heroin{
+      position:relative;
+      padding: 120px 0 110px;
+      text-align:center;
+    }
+
+    .hero-brand img{
+      height:260px;
+      width:auto;
+      margin-bottom:0px; /* logo y texto prácticamente unidos */
+      animation: fadeUp .9s ease-out both;
+    }
+
+    .lead{
+      margin-top:-4px; /* ajuste fino: acerca aún más el texto al logo */ /* texto pegado al logo */
+      font-size:1.35rem;
+      line-height:1.45;
+      max-width: 42ch;
+      margin-left:auto;
+      margin-right:auto;
+      color: var(--ink);
+      animation: fadeUp 1.1s ease-out both;
+      animation-delay:.1s;
+    }
+
+    .scroll-hint{
+      margin-top:46px;
+      display:flex;
+      justify-content:center;
+      animation: fadeUp 1.3s ease-out both;
+      animation-delay:.2s;
+    }
+
+    .scroll-hint span{
+      width:22px;
+      height:36px;
+      border-radius:14px;
+      border:1.5px solid rgba(11,60,111,.35);
+      position:relative;
+    }
+
+    .scroll-hint span:after{
+      content:"";
+      position:absolute;
+      top:6px;
+      left:50%;
+      transform:translateX(-50%);
+      width:4px;
+      height:6px;
+      border-radius:4px;
+      background:var(--brand);
+      animation: scrollDot 1.6s infinite;
+    }
+
+    @keyframes scrollDot{
+      0%{opacity:0; transform:translate(-50%,0)}
+      40%{opacity:1}
+      80%{opacity:0; transform:translate(-50%,14px)}
+      100%{opacity:0}
+    }
+
+    @keyframes fadeUp{
+      from{opacity:0; transform:translateY(18px)}
+      to{opacity:1; transform:translateY(0)}
+    }
+  </style>
+</head>
+
+<body>
+        </a>
+    </div>
+  </div>
+
+  <header class="hero" id="inicio">
+    <div class="wrap heroin">
+      <div class="hero-brand">
+      <div class="hero-brand" style="display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:18px; text-align:center;">
+        <img src="https://res.cloudinary.com/dn5hwiw3o/image/upload/f_webp/v1769889641/radio1_m44wfa.png" alt="Radiología Axis" style="height:260px;width:auto;" />
+      </div>
+      <p class="lead">Un circuito de diagnóstico por imágenes<br/>pensado para acompañar la práctica quiropráctica.</p>
+      <p class="brand-sign" style="margin-top:10px;font-size:.95rem;color:#0B3C6F;font-weight:600;">Radiología Axis</p>
+      <div class="scroll-hint"><span></span></div>
+
+      
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section class="section" id="por-que">
+        <h2 class="h2">Por qué los quiroprácticos eligen este circuito</h2>
+        <p class="p">Porque les permite trabajar con información diagnóstica clara, sin demoras innecesarias ni gestiones administrativas adicionales.</p>
+        <div style="height:10px"></div>
+        <p class="p">Radiología Axis organiza el circuito para que el profesional pueda enfocarse en su práctica y en el seguimiento del paciente.</p>
+      </section>
+
+      <section class="section" id="que">
+        <h2 class="h2">Qué es Radiología Axis</h2>
+        <p class="p">Radiología Axis es un servicio de diagnóstico por imágenes que acompaña la práctica quiropráctica mediante un circuito de trabajo profesional, diseñado para facilitar el acceso a estudios diagnósticos con respaldo médico y gestión administrativa integrada.</p>
+      </section>
+
+      <section class="section" id="como">
+        <h2 class="h2">Cómo funciona el circuito</h2>
+        <div class="steps">
+          <div class="step"><strong>1. Derivación</strong><div class="p">El profesional indica el estudio y el paciente se contacta con Radiología Axis.</div></div>
+          <div class="step"><strong>2. Gestión</strong><div class="p">Se coordina el estudio y, cuando corresponde, se gestiona la orden médica.</div></div>
+          <div class="step"><strong>3. Resultados</strong><div class="p">Las imágenes quedan disponibles de forma inmediata y el informe se entrega en el tiempo establecido.</div></div>
+        </div>
+      </section>
+
+      <section class="section" id="aporte">
+        <h2 class="h2">Qué aporta este circuito</h2>
+        <ul class="list">
+          <li>Acceso ágil a estudios por imágenes.</li>
+          <li>Respaldo médico cuando corresponde.</li>
+          <li>Gestión administrativa organizada.</li>
+          <li>Comunicación clara durante todo el proceso.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="respaldo">
+        <div class="team">
+          <div class="avatar"><img src="https://res.cloudinary.com/dn5hwiw3o/image/upload/c_fill,g_face,w_256,h_256,f_webp/v1769892530/Gemini_Generated_Image_66swkf66swkf66sw_fw3rp4.png" alt="Bianca B. D’Andrea" /></div>
+          <div class="avatar"><img src="https://res.cloudinary.com/dn5hwiw3o/image/upload/c_fill,g_face,w_256,h_256,f_webp/v1769891735/Gemini_Generated_Image_ir5fx5ir5fx5ir5f_tftdns.png" alt="Carla A. Nominati" /></div>
+        </div>
+        <h2 class="h2">Respaldo profesional</h2>
+        <p class="p"><strong>Radiología Axis</strong> · Servicio de Diagnóstico por Imágenes</p>
+        <div style="height:8px"></div>
+        <p class="p">Responsables: <strong>Bianca B. D’Andrea</strong> · <strong>Carla A. Nominati</strong></p>
+        <p class="p"><em>Matrículas profesionales visibles</em></p>
+        <p class="p">Rosario, Santa Fe</p>
+      </section>
+
+      <section class="section" id="red">
+        <h2 class="h2">Consultorios que ya trabajan con este circuito</h2>
+        <p class="p">Radiología Axis trabaja junto a consultorios quiroprácticos de Rosario que ya integran este circuito en su práctica diaria.</p>
+        <div class="logos" aria-label="Carrusel de logos (placeholders)">
+          <div class="track" aria-hidden="true">
+            <div class="chip">Centro Quiro 01</div>
+            <div class="chip">Quiropráctica Norte</div>
+            <div class="chip">Columna &amp; Salud</div>
+            <div class="chip">Movimiento Pro</div>
+            <div class="chip">Quiro Rosario</div>
+            <div class="chip">Postura Clínica</div>
+            <div class="chip">Espalda Viva</div>
+            <div class="chip">Centro Quiro 01</div>
+            <div class="chip">Quiropráctica Norte</div>
+            <div class="chip">Columna &amp; Salud</div>
+            <div class="chip">Movimiento Pro</div>
+            <div class="chip">Quiro Rosario</div>
+            <div class="chip">Postura Clínica</div>
+            <div class="chip">Espalda Viva</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="accion" style="border-bottom:none;">
+        <h2 class="h2">Sumarse al circuito</h2>
+        <div class="final">
+          <p class="p">Radiología Axis trabaja con un número limitado de profesionales para sostener el estándar de atención.</p>
+          <div style="height:10px"></div>
+          <p class="p">Si querés conocer cómo funciona el circuito en la práctica y evaluar si se adapta a tu consultorio, escribinos y despejamos tus dudas.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>© <span id="y"></span> Radiología Axis · Rosario, Santa Fe</small>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante (sin texto) -->
+  <a class="wa" aria-label="WhatsApp" href="https://wa.me/5493417422922?text=Hola,%20quisiera%20coordinar%20una%20breve%20presentaci%C3%B3n%20del%20Circuito%20de%20Diagn%C3%B3stico%20por%20Im%C3%A1genes%20para%20pr%C3%A1ctica%20quiropr%C3%A1ctica." target="_blank" rel="noopener">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path d="M19.11 17.59c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.43-2.18-1.36-.8-.72-1.34-1.62-1.5-1.9-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.54-.45-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27 0 1.34.98 2.64 1.12 2.82.14.18 1.93 2.95 4.67 4.13.65.28 1.15.45 1.55.58.65.2 1.24.17 1.7.1.52-.08 1.6-.65 1.83-1.28.23-.63.23-1.17.16-1.28-.07-.11-.25-.18-.52-.32Z" fill="#fff"/>
+      <path d="M16.06 3.2c-6.97 0-12.64 5.48-12.64 12.22 0 2.16.6 4.28 1.73 6.13L3.2 28.8l7.54-1.99c1.79.95 3.82 1.46 5.88 1.46h.01c6.97 0 12.64-5.48 12.64-12.22 0-3.26-1.34-6.33-3.77-8.66-2.43-2.33-5.64-3.61-9.44-3.61Zm0 22.77h-.01c-1.83 0-3.62-.48-5.17-1.38l-.37-.21-4.48 1.18 1.2-4.35-.24-.37c-1.05-1.62-1.6-3.49-1.6-5.42 0-5.46 4.79-9.91 10.67-9.91 2.85 0 5.25.96 7.06 2.7 1.81 1.74 2.81 4.06 2.81 6.52 0 5.46-4.79 9.85-10.86 9.85Z" fill="#fff"/>
+    </svg>
+  </a>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
